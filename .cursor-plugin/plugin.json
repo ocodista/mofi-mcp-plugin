@@ -1,0 +1,19 @@
+{
+  "name": "mofi",
+  "version": "1.0.0",
+  "description": "Ask your AI about Brazilian bank spending through Mofi's OAuth-secured MCP server.",
+  "author": {
+    "name": "Caju Labs"
+  },
+  "homepage": "https://omofi.com.br/mcp",
+  "repository": "https://github.com/ocodista/mofi-mcp-plugin",
+  "license": "MIT",
+  "keywords": [
+    "finance",
+    "open-finance",
+    "brazil",
+    "mcp"
+  ],
+  "logo": "assets/mofi-icon.png",
+  "mcpServers": "mcp.json"
+}
